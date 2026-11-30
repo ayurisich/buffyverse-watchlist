@@ -5,7 +5,7 @@ import EpisodeTable from "./EpisodeTable.jsx";
 import Progress from "./Progress.jsx";
 import SeriesFilter from "./SeriesFilter.jsx";
 import { progress } from "./progress.js";
-import { allNums, visibleEpisodes } from "./filters.js";
+import { allNums, nextUnwatched, visibleEpisodes } from "./filters.js";
 import { scrollTarget } from "./scroll.js";
 import { loadSet, saveSet } from "./storage.js";
 
@@ -40,6 +40,13 @@ export default function App() {
     if (el) el.scrollTop = el.scrollHeight;
   };
 
+  const next = nextUnwatched(episodes, excluded, watched);
+
+  const onFindNext = () => {
+    const row = wrapRef.current?.querySelector(`tr[data-num="${next.num}"]`);
+    row?.scrollIntoView?.({ block: "center" });
+  };
+
   const onToggle = (num) => {
     const next = toggled(watched, num);
     setWatched(next);
@@ -66,33 +73,67 @@ export default function App() {
   return (
     <div className="app">
       <Navbar />
-      <SeriesFilter
-        excluded={excluded}
-        onToggle={onToggleSeries}
-        colorEnabled={colorEnabled}
-      />
-      <Progress {...progress(episodes, excluded, watched)} />
-      <button type="button" onClick={() => setHideWatched(!hideWatched)}>
-        {hideWatched ? "SHOW ALL" : "HIDE WATCHED"}
-      </button>
-      <button type="button" onClick={onMarkAll}>
-        Mark all watched
-      </button>
-      <button type="button" onClick={onClearAll}>
-        Clear all
-      </button>
-      <button type="button" onClick={() => setColorEnabled(!colorEnabled)}>
-        {colorEnabled ? "DISABLE COLOR" : "ENABLE COLOR"}
-      </button>
-      <button type="button" onClick={onScrollEnd}>
-        END
-      </button>
+      <section className="up-next" aria-label="Up next">
+        {next ? (
+          <>
+            <p className="up-next-title">
+              <span className="up-next-label">Up next</span>
+              <strong>
+                {next.series} {next.episode}: {next.name}
+              </strong>
+            </p>
+            <div className="up-next-actions">
+              <button
+                type="button"
+                className="primary"
+                onClick={() => onToggle(next.num)}
+              >
+                Mark watched
+              </button>
+              <button type="button" onClick={onFindNext}>
+                Find in list
+              </button>
+            </div>
+          </>
+        ) : (
+          <p className="up-next-title">All caught up.</p>
+        )}
+      </section>
+      <div className="secondary">
+        <Progress {...progress(episodes, excluded, watched)} />
+        <SeriesFilter
+          excluded={excluded}
+          onToggle={onToggleSeries}
+          colorEnabled={colorEnabled}
+        />
+        <div className="list-actions">
+          <button type="button" onClick={() => setHideWatched(!hideWatched)}>
+            {hideWatched ? "SHOW ALL" : "HIDE WATCHED"}
+          </button>
+          <button type="button" onClick={() => setColorEnabled(!colorEnabled)}>
+            {colorEnabled ? "DISABLE COLOR" : "ENABLE COLOR"}
+          </button>
+          <button type="button" onClick={onScrollEnd}>
+            END
+          </button>
+          <details className="bulk">
+            <summary>Bulk actions</summary>
+            <button type="button" onClick={onMarkAll}>
+              Mark all watched
+            </button>
+            <button type="button" onClick={onClearAll}>
+              Clear all
+            </button>
+          </details>
+        </div>
+      </div>
       <div className="table-wrap" ref={wrapRef}>
         <EpisodeTable
           episodes={visibleEpisodes(episodes, excluded, { hideWatched, watched })}
           watched={watched}
           onToggle={onToggle}
           colorEnabled={colorEnabled}
+          nextNum={next?.num}
         />
       </div>
     </div>
