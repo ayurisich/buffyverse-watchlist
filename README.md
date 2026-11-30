@@ -24,3 +24,5 @@ comment** before it merges. Rules: [docs/issue-workflow.md](docs/issue-workflow.
     scripts/pickup/install-launchd.sh --uninstall # stop it
 
 The `PR Gate` check blocks merging until the PR links its issue and carries a fresh self-certification comment.
+
+Episode data: see [DATA-LICENSE.md](DATA-LICENSE.md) for sources and licensing.
