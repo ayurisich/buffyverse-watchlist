@@ -1,25 +1,45 @@
 import { useState } from "react";
 import episodes from "./episodes.json";
 import EpisodeTable from "./EpisodeTable.jsx";
+import SeriesFilter from "./SeriesFilter.jsx";
+import { visibleEpisodes } from "./filters.js";
 import { loadSet, saveSet } from "./storage.js";
 
 const WATCHED_KEY = "buffyverse-watched";
+const EXCLUDED_KEY = "buffyverse-excluded";
+
+function toggled(set, value) {
+  const next = new Set(set);
+  if (next.has(value)) next.delete(value);
+  else next.add(value);
+  return next;
+}
 
 export default function App() {
   const [watched, setWatched] = useState(() => loadSet(WATCHED_KEY));
+  const [excluded, setExcluded] = useState(() => loadSet(EXCLUDED_KEY));
 
   const onToggle = (num) => {
-    const next = new Set(watched);
-    if (next.has(num)) next.delete(num);
-    else next.add(num);
+    const next = toggled(watched, num);
     setWatched(next);
     saveSet(WATCHED_KEY, next);
+  };
+
+  const onToggleSeries = (name) => {
+    const next = toggled(excluded, name);
+    setExcluded(next);
+    saveSet(EXCLUDED_KEY, next);
   };
 
   return (
     <>
       <h1>Buffyverse Watchlist</h1>
-      <EpisodeTable episodes={episodes} watched={watched} onToggle={onToggle} />
+      <SeriesFilter excluded={excluded} onToggle={onToggleSeries} />
+      <EpisodeTable
+        episodes={visibleEpisodes(episodes, excluded)}
+        watched={watched}
+        onToggle={onToggle}
+      />
     </>
   );
 }
