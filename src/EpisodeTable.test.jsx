@@ -1,6 +1,8 @@
-import { render, screen } from "@testing-library/react";
-import { expect, test } from "vitest";
+import { cleanup, fireEvent, render, screen } from "@testing-library/react";
+import { afterEach, expect, test } from "vitest";
 import EpisodeTable from "./EpisodeTable.jsx";
+
+afterEach(cleanup);
 
 const episodes = [
   { num: 1, series: "Film Series", episode: "Film", name: "First" },
@@ -14,5 +16,21 @@ test("renders one row per episode in num order with cell text", () => {
   expect(rows.length).toBe(3);
   expect(rows.map((r) => r.getAttribute("data-num"))).toEqual(["1", "2", "3"]);
   const cells = [...rows[1].querySelectorAll("td")].map((c) => c.textContent);
-  expect(cells).toEqual(["2", "Show A", "S1E1", "Second"]);
+  expect(cells).toEqual(["", "2", "Show A", "S1E1", "Second"]);
+});
+
+test("checkbox calls onToggle with num; watched row has is-watched", () => {
+  const calls = [];
+  render(
+    <EpisodeTable
+      episodes={episodes}
+      watched={new Set([2])}
+      onToggle={(n) => calls.push(n)}
+    />,
+  );
+  fireEvent.click(screen.getByLabelText("Mark Third as watched"));
+  expect(calls).toEqual([3]);
+  const rows = screen.getAllByRole("row").slice(1);
+  expect(rows[1].className).toBe("is-watched");
+  expect(rows[0].className).toBe("");
 });

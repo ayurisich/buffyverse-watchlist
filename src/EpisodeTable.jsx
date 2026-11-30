@@ -1,9 +1,14 @@
-export default function EpisodeTable({ episodes }) {
+export default function EpisodeTable({
+  episodes,
+  watched = new Set(),
+  onToggle = () => {},
+}) {
   const sorted = [...episodes].sort((a, b) => a.num - b.num);
   return (
     <table className="ep-table">
       <thead>
         <tr>
+          <th className="col-watch">Watched</th>
           <th className="col-num">#</th>
           <th className="col-series">Series</th>
           <th className="col-episode">Episode</th>
@@ -12,7 +17,19 @@ export default function EpisodeTable({ episodes }) {
       </thead>
       <tbody>
         {sorted.map((ep) => (
-          <tr key={ep.num} data-num={ep.num}>
+          <tr
+            key={ep.num}
+            data-num={ep.num}
+            className={watched.has(ep.num) ? "is-watched" : undefined}
+          >
+            <td className="col-watch">
+              <input
+                type="checkbox"
+                aria-label={`Mark ${ep.name} as watched`}
+                checked={watched.has(ep.num)}
+                onChange={() => onToggle(ep.num)}
+              />
+            </td>
             <td className="col-num">{ep.num}</td>
             <td className="col-series">{ep.series}</td>
             <td className="col-episode">{ep.episode}</td>
