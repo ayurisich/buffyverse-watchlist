@@ -26,3 +26,7 @@ h1 {
 .ep-table .col-num {
   text-align: right;
 }
+
+.ep-table tr.is-watched {
+  opacity: 0.45;
+}
