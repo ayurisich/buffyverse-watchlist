@@ -32,7 +32,7 @@ export default function App() {
     if (target === null) return;
     const row = wrapRef.current?.querySelector(`tr[data-num="${target}"]`);
     row?.scrollIntoView?.({ block: "center" });
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    // Runs once on mount to scroll to the saved position.
   }, []);
 
   const onScrollEnd = () => {
@@ -48,21 +48,21 @@ export default function App() {
   };
 
   const onToggle = (num) => {
-    const next = toggled(watched, num);
-    setWatched(next);
-    saveSet(WATCHED_KEY, next);
+    const updated = toggled(watched, num);
+    setWatched(updated);
+    saveSet(WATCHED_KEY, updated);
   };
 
   const onToggleSeries = (name) => {
-    const next = toggled(excluded, name);
-    setExcluded(next);
-    saveSet(EXCLUDED_KEY, next);
+    const updated = toggled(excluded, name);
+    setExcluded(updated);
+    saveSet(EXCLUDED_KEY, updated);
   };
 
-  const replaceWatched = (message, next) => {
+  const replaceWatched = (message, updated) => {
     if (!window.confirm(message)) return;
-    setWatched(next);
-    saveSet(WATCHED_KEY, next);
+    setWatched(updated);
+    saveSet(WATCHED_KEY, updated);
   };
 
   const onMarkAll = () =>
