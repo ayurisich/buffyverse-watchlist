@@ -1,0 +1,26 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pickup script tests
+        run: python3 -m unittest discover -s scripts/pickup -v
+      - uses: actions/setup-node@v4
+        if: hashFiles('package.json') != ''
+        with:
+          node-version: 22
+          cache: npm
+      - name: App lint, test, build (when the app exists)
+        if: hashFiles('package.json') != ''
+        run: |
+          npm ci
+          for s in lint test build; do
+            if node -e "process.exit(require('./package.json').scripts?.['$s']?0:1)"; then npm run "$s" --if-present; fi
+          done

@@ -1,0 +1,22 @@
+name: Chore
+description: Maintenance, tooling, tech debt.
+labels: ["kind:chore", "phase:requirements"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Follows docs/issue-workflow.md. Opens at **phase:requirements**; planning
+        (`/plan`) is interactive, implementation is picked up automatically.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What and why, in a paragraph or two.
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of scope
+    validations:
+      required: false

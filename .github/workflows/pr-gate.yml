@@ -1,0 +1,57 @@
+name: PR Gate
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited]
+  issue_comment:
+    types: [created, edited]
+permissions:
+  contents: read
+  pull-requests: read
+  issues: read
+  actions: write
+jobs:
+  gate:
+    # Required status check. Needs: `Closes #N` in the PR body and a
+    # "## Self-certification" comment by the PR author newer than the last commit.
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check issue link and self-certification
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+          BODY: ${{ github.event.pull_request.body }}
+        run: |
+          set -euo pipefail
+          if ! printf '%s' "$BODY" | grep -qiE '(closes|fixes|resolves) +#[0-9]+'; then
+            echo "::error::PR body must contain 'Closes #N' (every change needs an issue)."; exit 1
+          fi
+          last_commit=$(gh api "repos/$REPO/pulls/$PR/commits" --paginate --jq '.[].commit.committer.date' | sort | tail -1)
+          cert=$(gh api "repos/$REPO/issues/$PR/comments" --paginate \
+            --jq "[.[] | select(.user.login == \"$AUTHOR\" and (.body | startswith(\"## Self-certification\")))] | map(.created_at) | sort | last // empty")
+          if [ -z "$cert" ]; then
+            echo "::error::No '## Self-certification' comment from $AUTHOR on this PR."; exit 1
+          fi
+          if [[ "$cert" < "$last_commit" ]]; then
+            echo "::error::Self-certification ($cert) is older than the last commit ($last_commit); re-certify."; exit 1
+          fi
+          echo "OK: issue linked; certified at $cert (last commit $last_commit)"
+
+  rerun:
+    # A comment does not trigger the PR event, so re-run the gate when one is posted.
+    if: github.event_name == 'issue_comment' && github.event.issue.pull_request && startsWith(github.event.comment.body, '## Self-certification')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Re-run the latest gate run for this PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.issue.number }}
+        run: |
+          set -euo pipefail
+          branch=$(gh api "repos/$REPO/pulls/$PR" --jq .head.ref)
+          run_id=$(gh run list --repo "$REPO" --workflow pr-gate.yml --event pull_request --branch "$branch" --limit 1 --json databaseId --jq '.[0].databaseId')
+          [ -n "$run_id" ] || { echo "no gate run found"; exit 0; }
+          gh run rerun "$run_id" --repo "$REPO" || echo "rerun skipped (run may still be in progress)"
