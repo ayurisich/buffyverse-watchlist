@@ -42,7 +42,7 @@ test("checkbox calls onToggle with num; watched row has is-watched", () => {
       onToggle={(n) => calls.push(n)}
     />,
   );
-  fireEvent.click(screen.getByLabelText("Mark Third as watched"));
+  fireEvent.click(screen.getByLabelText("Mark Show A S1E2 Third as watched"));
   expect(calls).toEqual([3]);
   const rows = screen.getAllByRole("row").slice(1);
   expect(rows[1].className).toBe("is-watched");
@@ -55,9 +55,17 @@ test("Watch column links known series in a new tab, blank otherwise", () => {
     { num: 2, series: "Show A", episode: "S1E1", name: "B" },
   ];
   render(<EpisodeTable episodes={eps} />);
-  const links = screen.getAllByRole("link", { name: "Watch on Disney+" });
+  const links = screen.getAllByRole("link", { name: "Watch Angel on Disney+ (opens in a new tab)" });
   expect(links.length).toBe(1);
   expect(links[0].getAttribute("href")).toMatch(/disneyplus\.com/);
   expect(links[0].getAttribute("target")).toBe("_blank");
   expect(links[0].getAttribute("rel")).toBe("noreferrer");
+});
+
+test("link keeps visible text; every header has scope=col", () => {
+  render(<EpisodeTable episodes={[{ num: 1, series: "Angel", episode: "S1E1", name: "A" }]} />);
+  expect(screen.getByRole("link").textContent).toBe("Watch on Disney+");
+  const ths = screen.getAllByRole("columnheader");
+  expect(ths.length).toBe(6);
+  ths.forEach((th) => expect(th.getAttribute("scope")).toBe("col"));
 });
