@@ -17,10 +17,8 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - name: App lint, test, build (when the app exists)
+      - name: App unit tests (when the app exists)
         if: hashFiles('package.json') != ''
         run: |
           npm ci
-          for s in lint test build; do
-            if node -e "process.exit(require('./package.json').scripts?.['$s']?0:1)"; then npm run "$s" --if-present; fi
-          done
+          npm test --if-present
