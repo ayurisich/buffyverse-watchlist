@@ -1,4 +1,5 @@
 import { classFor } from "./series.js";
+import { streamingFor } from "./streaming.js";
 
 export default function EpisodeTable({
   episodes,
@@ -16,6 +17,7 @@ export default function EpisodeTable({
           <th className="col-series">Series</th>
           <th className="col-episode">Episode</th>
           <th className="col-name">Name</th>
+          <th className="col-stream">Watch</th>
         </tr>
       </thead>
       <tbody>
@@ -42,6 +44,17 @@ export default function EpisodeTable({
             <td className="col-series">{ep.series}</td>
             <td className="col-episode">{ep.episode}</td>
             <td className="col-name">{ep.name}</td>
+            <td className="col-stream">
+              {streamingFor(ep.series) && (
+                <a
+                  href={streamingFor(ep.series).url}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  {streamingFor(ep.series).label}
+                </a>
+              )}
+            </td>
           </tr>
         ))}
       </tbody>

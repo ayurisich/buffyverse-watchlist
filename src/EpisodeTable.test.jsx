@@ -16,7 +16,7 @@ test("renders one row per episode in num order with cell text", () => {
   expect(rows.length).toBe(3);
   expect(rows.map((r) => r.getAttribute("data-num"))).toEqual(["1", "2", "3"]);
   const cells = [...rows[1].querySelectorAll("td")].map((c) => c.textContent);
-  expect(cells).toEqual(["", "2", "Show A", "S1E1", "Second"]);
+  expect(cells).toEqual(["", "2", "Show A", "S1E1", "Second", ""]);
 });
 
 test("rows carry series class when colorEnabled, none when disabled", () => {
@@ -47,4 +47,17 @@ test("checkbox calls onToggle with num; watched row has is-watched", () => {
   const rows = screen.getAllByRole("row").slice(1);
   expect(rows[1].className).toBe("is-watched");
   expect(rows[0].className).toBe("");
+});
+
+test("Watch column links known series in a new tab, blank otherwise", () => {
+  const eps = [
+    { num: 1, series: "Angel", episode: "S1E1", name: "A" },
+    { num: 2, series: "Show A", episode: "S1E1", name: "B" },
+  ];
+  render(<EpisodeTable episodes={eps} />);
+  const links = screen.getAllByRole("link", { name: "Disney+" });
+  expect(links.length).toBe(1);
+  expect(links[0].getAttribute("href")).toMatch(/disneyplus\.com/);
+  expect(links[0].getAttribute("target")).toBe("_blank");
+  expect(links[0].getAttribute("rel")).toBe("noreferrer");
 });
