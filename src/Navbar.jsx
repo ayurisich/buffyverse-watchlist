@@ -12,7 +12,20 @@ const LINKS = [
 export default function Navbar() {
   return (
     <nav className="navbar">
-      <h1>Buffyverse Watchlist</h1>
+      <h1>
+        <svg
+          className="title-mark"
+          viewBox="0 0 16 16"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <path
+            fill="currentColor"
+            d="M7 0h2v5h4v2H9v9H7V7H3V5h4z"
+          />
+        </svg>
+        Buffyverse Watchlist
+      </h1>
       <ul>
         {LINKS.map(({ label, href }) => (
           <li key={href}>
