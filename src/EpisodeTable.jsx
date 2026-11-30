@@ -13,12 +13,12 @@ export default function EpisodeTable({
     <table className="ep-table">
       <thead>
         <tr>
-          <th className="col-watch">Watched</th>
-          <th className="col-num">#</th>
-          <th className="col-series">Series</th>
-          <th className="col-episode">Episode</th>
-          <th className="col-name">Name</th>
-          <th className="col-stream">Watch</th>
+          <th scope="col" className="col-watch">Watched</th>
+          <th scope="col" className="col-num">#</th>
+          <th scope="col" className="col-series">Series</th>
+          <th scope="col" className="col-episode">Episode</th>
+          <th scope="col" className="col-name">Name</th>
+          <th scope="col" className="col-stream">Watch</th>
         </tr>
       </thead>
       <tbody>
@@ -37,7 +37,7 @@ export default function EpisodeTable({
             <td className="col-watch">
               <input
                 type="checkbox"
-                aria-label={`Mark ${ep.name} as watched`}
+                aria-label={`Mark ${ep.series} ${ep.episode} ${ep.name} as watched`}
                 checked={watched.has(ep.num)}
                 onChange={() => onToggle(ep.num)}
               />
@@ -52,6 +52,7 @@ export default function EpisodeTable({
                   href={streamingFor(ep.series).url}
                   target="_blank"
                   rel="noreferrer"
+                  aria-label={`Watch ${ep.series} on Disney+ (opens in a new tab)`}
                 >
                   {streamingFor(ep.series).label}
                 </a>
