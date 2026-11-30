@@ -1,7 +1,9 @@
 import { useState } from "react";
 import episodes from "./episodes.json";
 import EpisodeTable from "./EpisodeTable.jsx";
+import Progress from "./Progress.jsx";
 import SeriesFilter from "./SeriesFilter.jsx";
+import { progress } from "./progress.js";
 import { visibleEpisodes } from "./filters.js";
 import { loadSet, saveSet } from "./storage.js";
 
@@ -35,6 +37,7 @@ export default function App() {
     <>
       <h1>Buffyverse Watchlist</h1>
       <SeriesFilter excluded={excluded} onToggle={onToggleSeries} />
+      <Progress {...progress(episodes, excluded, watched)} />
       <EpisodeTable
         episodes={visibleEpisodes(episodes, excluded)}
         watched={watched}
