@@ -45,5 +45,35 @@ class Slots(unittest.TestCase):
         self.assertTrue(pickup._alive(os.getpid()))
 
 
+class SessionEnv(unittest.TestCase):
+    class T:
+        gh, git, claude = "/a/gh", "/b/git", "/c/claude"
+
+    def test_token_and_path(self):
+        import tempfile
+        with tempfile.NamedTemporaryFile("w", delete=False) as fh:
+            fh.write("tok123\n")
+        os.environ["BUFFY_TOKEN_FILE"] = fh.name
+        try:
+            env = pickup.session_env(self.T)
+            self.assertEqual(env["CLAUDE_CODE_OAUTH_TOKEN"], "tok123")
+            for d in ("/a", "/b", "/c"):
+                self.assertIn(d, env["PATH"].split(os.pathsep))
+            node = pickup._node_dir()
+            if node:
+                self.assertIn(node, env["PATH"].split(os.pathsep))
+        finally:
+            del os.environ["BUFFY_TOKEN_FILE"]
+            os.unlink(fh.name)
+
+    def test_no_token_file(self):
+        os.environ["BUFFY_TOKEN_FILE"] = "/nonexistent/token"
+        try:
+            self.assertNotIn("CLAUDE_CODE_OAUTH_TOKEN",
+                             {k for k in pickup.session_env(self.T) if k not in os.environ})
+        finally:
+            del os.environ["BUFFY_TOKEN_FILE"]
+
+
 if __name__ == "__main__":
     unittest.main()

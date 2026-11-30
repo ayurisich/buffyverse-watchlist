@@ -16,7 +16,9 @@ Only network calls are `gh` (GitHub) and `git fetch`; nothing personal is sent.
 
 Cap: env BUFFY_PICKUP_CAP (int, default 1, clamped to 1..3).
 Env: GH_BIN, GIT_BIN, CLAUDE_BIN override binary lookup; BUFFY_PICKUP_STATE_DIR
-overrides ~/.local/state/buffyverse-pickup; BUFFY_CLAUDE_ARGS adds extra flags
+overrides ~/.local/state/buffyverse-pickup;
+BUFFY_TOKEN_FILE overrides ~/.config/buffyverse-pickup/oauth-token (from `claude setup-token`,
+chmod 600; passed to sessions as CLAUDE_CODE_OAUTH_TOKEN); BUFFY_CLAUDE_ARGS adds extra flags
 for claude (shell-split); BUFFY_PICKUP_DRY_RUN=1 prints what would be claimed.
 
 State (first-seen-in-dev time, session pid, one-shot notices) lives in
@@ -25,6 +27,7 @@ A session that dies without clearing the label leaves its slot held (fail-safe);
 this script notifies once. A launch failure after claiming reverts the claim.
 """
 import datetime
+import glob
 import json
 import os
 import shlex
@@ -236,6 +239,39 @@ def remove_worktree(t, num, slug, branch):
     return not os.path.exists(path)
 
 
+def _node_dir():
+    """Directory of the node binary (PATH first, else the newest nvm install), or None."""
+    found = shutil.which("node")
+    if found:
+        return os.path.dirname(found)
+    cands = sorted(glob.glob(os.path.expanduser("~/.nvm/versions/node/*/bin/node")),
+                   key=lambda p: [int(x) if x.isdigit() else 0 for x in
+                                  p.split("/versions/node/")[1].split("/")[0].lstrip("v").split(".")])
+    return os.path.dirname(cands[-1]) if cands else None
+
+
+def token_file():
+    return os.environ.get("BUFFY_TOKEN_FILE") or os.path.expanduser(
+        "~/.config/buffyverse-pickup/oauth-token")
+
+
+def session_env(t):
+    """Environment for a launched session: tool dirs (incl. node) on PATH, and the
+    unattended auth token from `claude setup-token` when its file exists."""
+    env = dict(os.environ)
+    dirs = [os.path.dirname(t.gh), os.path.dirname(t.git), os.path.dirname(t.claude),
+            _node_dir(), "/opt/homebrew/bin", "/usr/local/bin", env.get("PATH", "")]
+    env["PATH"] = os.pathsep.join(d for d in dirs if d)
+    try:
+        with open(token_file()) as fh:
+            token = fh.read().strip()
+        if token:
+            env["CLAUDE_CODE_OAUTH_TOKEN"] = token
+    except OSError:
+        pass
+    return env
+
+
 def launch_session(t, num, title, slug, branch, worktree):
     with open(PROMPT_TEMPLATE) as fh:
         prompt = render_prompt(fh.read(), REPO=REPO, NUM=num, TITLE=title, SLUG=slug, BRANCH=branch,
@@ -245,9 +281,7 @@ def launch_session(t, num, title, slug, branch, worktree):
     log = open(os.path.join(logs, f"issue-{num}.log"), "ab")
     argv = [t.claude, "-p", prompt, "--permission-mode", "acceptEdits",
             *shlex.split(os.environ.get("BUFFY_CLAUDE_ARGS", ""))]
-    env = dict(os.environ)
-    env["PATH"] = os.pathsep.join([os.path.dirname(t.gh), os.path.dirname(t.git),
-                                   os.path.dirname(t.claude), env.get("PATH", "")])
+    env = session_env(t)
     proc = subprocess.Popen(argv, cwd=worktree, stdin=subprocess.DEVNULL, stdout=log, stderr=log,
                             env=env, start_new_session=True)
     return proc.pid
