@@ -7,3 +7,7 @@ export function visibleEpisodes(
     (e) => !excluded.has(e.series) && !(hideWatched && watched.has(e.num)),
   );
 }
+
+export function allNums(episodes) {
+  return new Set(episodes.map((e) => e.num));
+}
