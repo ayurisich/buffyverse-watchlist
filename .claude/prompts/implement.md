@@ -14,8 +14,8 @@ the user a question; a question is a graceful block (see 8).
 3. Implement the tasks. Use test-driven-development and
    verification-before-completion for technique. Commit in small commits with
    clear messages. No Co-Authored-By lines.
-4. Verify with the project's lint/test/build scripts (whatever package.json
-   defines). Do not claim a check you did not run.
+4. Verify by running the unit tests (`npm test`) only; write a small unit test
+   for new logic, nothing else. Do not claim a check you did not run.
 5. Push the branch and open a PR with `gh pr create`; the body must contain
    `Closes #{{NUM}}`. Watch CI (`gh pr checks --watch`), fix failures, address any
    review comments until every check except `PR Gate` is green.
