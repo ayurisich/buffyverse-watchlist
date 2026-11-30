@@ -8,7 +8,7 @@ in the repo.
 
 1. **Open an issue.** Every change starts as an issue.
 2. **Open a PR** from branch `issue-<N>-<slug>` whose body contains `Closes #N`.
-3. **Post a self-certification comment** on the PR (format below), *after* the
+3. **Post a self-certification PR review** on the PR (format below), *after* the
    last commit is pushed and CI is green.
 4. **Merge** with squash-and-merge. Code reaches `main` only this way; never push
    to `main` directly (branch protection enforces it, including for admins).
@@ -16,9 +16,9 @@ in the repo.
 The `PR Gate` check fails until (2) and (3) are satisfied, and is required for
 merge. The only commit made without this path is the repo bootstrap commit.
 
-## Self-certification comment
+## Self-certification (PR review)
 
-Posted with `gh pr comment <PR> --body-file <file>` by the PR author. The first
+Posted as a PR review with `gh pr review <PR> --comment --body-file <file>` by the PR author (GitHub does not allow approving your own PR, so the state is COMMENTED). A plain PR or issue comment does not count. The first
 line must be exactly `## Self-certification`. It must be newer than the PR's
 last commit (a later push invalidates it; re-certify). Body:
 
