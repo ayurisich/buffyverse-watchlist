@@ -1,10 +1,11 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import episodes from "./episodes.json";
 import EpisodeTable from "./EpisodeTable.jsx";
 import Progress from "./Progress.jsx";
 import SeriesFilter from "./SeriesFilter.jsx";
 import { progress } from "./progress.js";
 import { allNums, visibleEpisodes } from "./filters.js";
+import { scrollTarget } from "./scroll.js";
 import { loadSet, saveSet } from "./storage.js";
 
 const WATCHED_KEY = "buffyverse-watched";
@@ -21,6 +22,21 @@ export default function App() {
   const [watched, setWatched] = useState(() => loadSet(WATCHED_KEY));
   const [excluded, setExcluded] = useState(() => loadSet(EXCLUDED_KEY));
   const [hideWatched, setHideWatched] = useState(false);
+
+  const wrapRef = useRef(null);
+
+  useEffect(() => {
+    const target = scrollTarget(watched);
+    if (target === null) return;
+    const row = wrapRef.current?.querySelector(`tr[data-num="${target}"]`);
+    row?.scrollIntoView?.({ block: "center" });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const onScrollEnd = () => {
+    const el = wrapRef.current;
+    if (el) el.scrollTop = el.scrollHeight;
+  };
 
   const onToggle = (num) => {
     const next = toggled(watched, num);
@@ -46,7 +62,7 @@ export default function App() {
     replaceWatched("Clear all watched progress?", new Set());
 
   return (
-    <>
+    <div className="app">
       <h1>Buffyverse Watchlist</h1>
       <SeriesFilter excluded={excluded} onToggle={onToggleSeries} />
       <Progress {...progress(episodes, excluded, watched)} />
@@ -59,11 +75,16 @@ export default function App() {
       <button type="button" onClick={onClearAll}>
         Clear all
       </button>
-      <EpisodeTable
-        episodes={visibleEpisodes(episodes, excluded, { hideWatched, watched })}
-        watched={watched}
-        onToggle={onToggle}
-      />
-    </>
+      <button type="button" onClick={onScrollEnd}>
+        END
+      </button>
+      <div className="table-wrap" ref={wrapRef}>
+        <EpisodeTable
+          episodes={visibleEpisodes(episodes, excluded, { hideWatched, watched })}
+          watched={watched}
+          onToggle={onToggle}
+        />
+      </div>
+    </div>
   );
 }
