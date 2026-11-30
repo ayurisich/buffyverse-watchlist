@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import episodes from "./episodes.json";
+import Navbar from "./Navbar.jsx";
 import EpisodeTable from "./EpisodeTable.jsx";
 import Progress from "./Progress.jsx";
 import SeriesFilter from "./SeriesFilter.jsx";
@@ -64,7 +65,7 @@ export default function App() {
 
   return (
     <div className="app">
-      <h1>Buffyverse Watchlist</h1>
+      <Navbar />
       <SeriesFilter
         excluded={excluded}
         onToggle={onToggleSeries}
