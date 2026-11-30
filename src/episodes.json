@@ -1,0 +1,1787 @@
+[
+  {
+    "num": 1,
+    "series": "Buffy the Vampire Slayer (1992 film)",
+    "episode": "Film",
+    "name": "Buffy the Vampire Slayer",
+    "airDate": "July 31, 1992"
+  },
+  {
+    "num": 2,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S1E1",
+    "name": "Welcome to the Hellmouth",
+    "airDate": "March 10, 1997"
+  },
+  {
+    "num": 3,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S1E2",
+    "name": "The Harvest",
+    "airDate": "March 10, 1997"
+  },
+  {
+    "num": 4,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S1E3",
+    "name": "Witch",
+    "airDate": "March 17, 1997"
+  },
+  {
+    "num": 5,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S1E4",
+    "name": "Teacher's Pet",
+    "airDate": "March 25, 1997"
+  },
+  {
+    "num": 6,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S1E5",
+    "name": "Never Kill a Boy on the First Date",
+    "airDate": "March 31, 1997"
+  },
+  {
+    "num": 7,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S1E6",
+    "name": "The Pack",
+    "airDate": "April 7, 1997"
+  },
+  {
+    "num": 8,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S1E7",
+    "name": "Angel",
+    "airDate": "April 14, 1997"
+  },
+  {
+    "num": 9,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S1E8",
+    "name": "I, Robot... You, Jane",
+    "airDate": "April 28, 1997"
+  },
+  {
+    "num": 10,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S1E9",
+    "name": "The Puppet Show",
+    "airDate": "May 5, 1997"
+  },
+  {
+    "num": 11,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S1E10",
+    "name": "Nightmares",
+    "airDate": "May 12, 1997"
+  },
+  {
+    "num": 12,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S1E11",
+    "name": "Out of Mind, Out of Sight",
+    "airDate": "May 19, 1997"
+  },
+  {
+    "num": 13,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S1E12",
+    "name": "Prophecy Girl",
+    "airDate": "June 2, 1997"
+  },
+  {
+    "num": 14,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S2E1",
+    "name": "When She Was Bad",
+    "airDate": "September 15, 1997"
+  },
+  {
+    "num": 15,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S2E2",
+    "name": "Some Assembly Required",
+    "airDate": "September 22, 1997"
+  },
+  {
+    "num": 16,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S2E3",
+    "name": "School Hard",
+    "airDate": "September 29, 1997"
+  },
+  {
+    "num": 17,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S2E4",
+    "name": "Inca Mummy Girl",
+    "airDate": "October 6, 1997"
+  },
+  {
+    "num": 18,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S2E5",
+    "name": "Reptile Boy",
+    "airDate": "October 13, 1997"
+  },
+  {
+    "num": 19,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S2E6",
+    "name": "Halloween",
+    "airDate": "October 27, 1997"
+  },
+  {
+    "num": 20,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S2E7",
+    "name": "Lie to Me",
+    "airDate": "November 3, 1997"
+  },
+  {
+    "num": 21,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S2E8",
+    "name": "The Dark Age",
+    "airDate": "November 10, 1997"
+  },
+  {
+    "num": 22,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S2E9",
+    "name": "What's My Line?: Part I",
+    "airDate": "November 17, 1997"
+  },
+  {
+    "num": 23,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S2E10",
+    "name": "What's My Line?: Part II",
+    "airDate": "November 24, 1997"
+  },
+  {
+    "num": 24,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S2E11",
+    "name": "Ted",
+    "airDate": "December 8, 1997"
+  },
+  {
+    "num": 25,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S2E12",
+    "name": "Bad Eggs",
+    "airDate": "January 12, 1998"
+  },
+  {
+    "num": 26,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S2E13",
+    "name": "Surprise",
+    "airDate": "January 19, 1998"
+  },
+  {
+    "num": 27,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S2E14",
+    "name": "Innocence",
+    "airDate": "January 20, 1998"
+  },
+  {
+    "num": 28,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S2E15",
+    "name": "Phases",
+    "airDate": "January 27, 1998"
+  },
+  {
+    "num": 29,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S2E16",
+    "name": "Bewitched, Bothered and Bewildered",
+    "airDate": "February 10, 1998"
+  },
+  {
+    "num": 30,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S2E17",
+    "name": "Passion",
+    "airDate": "February 24, 1998"
+  },
+  {
+    "num": 31,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S2E18",
+    "name": "Killed by Death",
+    "airDate": "March 3, 1998"
+  },
+  {
+    "num": 32,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S2E19",
+    "name": "I Only Have Eyes for You",
+    "airDate": "April 28, 1998"
+  },
+  {
+    "num": 33,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S2E20",
+    "name": "Go Fish",
+    "airDate": "May 5, 1998"
+  },
+  {
+    "num": 34,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S2E21",
+    "name": "Becoming: Part I",
+    "airDate": "May 12, 1998"
+  },
+  {
+    "num": 35,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S2E22",
+    "name": "Becoming: Part II",
+    "airDate": "May 19, 1998"
+  },
+  {
+    "num": 36,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S3E1",
+    "name": "Anne",
+    "airDate": "September 29, 1998"
+  },
+  {
+    "num": 37,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S3E2",
+    "name": "Dead Man's Party",
+    "airDate": "October 6, 1998"
+  },
+  {
+    "num": 38,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S3E3",
+    "name": "Faith, Hope & Trick",
+    "airDate": "October 13, 1998"
+  },
+  {
+    "num": 39,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S3E4",
+    "name": "Beauty and the Beasts",
+    "airDate": "October 20, 1998"
+  },
+  {
+    "num": 40,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S3E5",
+    "name": "Homecoming",
+    "airDate": "November 3, 1998"
+  },
+  {
+    "num": 41,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S3E6",
+    "name": "Band Candy",
+    "airDate": "November 10, 1998"
+  },
+  {
+    "num": 42,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S3E7",
+    "name": "Revelations",
+    "airDate": "November 17, 1998"
+  },
+  {
+    "num": 43,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S3E8",
+    "name": "Lovers Walk",
+    "airDate": "November 24, 1998"
+  },
+  {
+    "num": 44,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S3E9",
+    "name": "The Wish",
+    "airDate": "December 8, 1998"
+  },
+  {
+    "num": 45,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S3E10",
+    "name": "Amends",
+    "airDate": "December 15, 1998"
+  },
+  {
+    "num": 46,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S3E11",
+    "name": "Gingerbread",
+    "airDate": "January 12, 1999"
+  },
+  {
+    "num": 47,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S3E12",
+    "name": "Helpless",
+    "airDate": "January 19, 1999"
+  },
+  {
+    "num": 48,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S3E13",
+    "name": "The Zeppo",
+    "airDate": "January 26, 1999"
+  },
+  {
+    "num": 49,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S3E14",
+    "name": "Bad Girls",
+    "airDate": "February 9, 1999"
+  },
+  {
+    "num": 50,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S3E15",
+    "name": "Consequences",
+    "airDate": "February 16, 1999"
+  },
+  {
+    "num": 51,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S3E16",
+    "name": "Doppelgangland",
+    "airDate": "February 23, 1999"
+  },
+  {
+    "num": 52,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S3E17",
+    "name": "Enemies",
+    "airDate": "March 16, 1999"
+  },
+  {
+    "num": 53,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S3E18",
+    "name": "Earshot",
+    "airDate": "April 14, 1999"
+  },
+  {
+    "num": 54,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S3E19",
+    "name": "Choices",
+    "airDate": "May 4, 1999"
+  },
+  {
+    "num": 55,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S3E20",
+    "name": "The Prom",
+    "airDate": "May 11, 1999"
+  },
+  {
+    "num": 56,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S3E21",
+    "name": "Graduation Day: Part I",
+    "airDate": "May 18, 1999"
+  },
+  {
+    "num": 57,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S3E22",
+    "name": "Graduation Day: Part II",
+    "airDate": "July 13, 1999"
+  },
+  {
+    "num": 58,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S4E1",
+    "name": "The Freshman",
+    "airDate": "October 5, 1999"
+  },
+  {
+    "num": 59,
+    "series": "Angel",
+    "episode": "S1E1",
+    "name": "City of",
+    "airDate": "October 5, 1999"
+  },
+  {
+    "num": 60,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S4E2",
+    "name": "Living Conditions",
+    "airDate": "October 12, 1999"
+  },
+  {
+    "num": 61,
+    "series": "Angel",
+    "episode": "S1E2",
+    "name": "Lonely Hearts",
+    "airDate": "October 12, 1999"
+  },
+  {
+    "num": 62,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S4E3",
+    "name": "The Harsh Light of Day",
+    "airDate": "October 19, 1999"
+  },
+  {
+    "num": 63,
+    "series": "Angel",
+    "episode": "S1E3",
+    "name": "In the Dark",
+    "airDate": "October 19, 1999"
+  },
+  {
+    "num": 64,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S4E4",
+    "name": "Fear, Itself",
+    "airDate": "October 26, 1999"
+  },
+  {
+    "num": 65,
+    "series": "Angel",
+    "episode": "S1E4",
+    "name": "I Fall to Pieces",
+    "airDate": "October 26, 1999"
+  },
+  {
+    "num": 66,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S4E5",
+    "name": "Beer Bad",
+    "airDate": "November 2, 1999"
+  },
+  {
+    "num": 67,
+    "series": "Angel",
+    "episode": "S1E5",
+    "name": "Rm w/a Vu",
+    "airDate": "November 2, 1999"
+  },
+  {
+    "num": 68,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S4E6",
+    "name": "Wild at Heart",
+    "airDate": "November 9, 1999"
+  },
+  {
+    "num": 69,
+    "series": "Angel",
+    "episode": "S1E6",
+    "name": "Sense & Sensitivity",
+    "airDate": "November 9, 1999"
+  },
+  {
+    "num": 70,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S4E7",
+    "name": "The Initiative",
+    "airDate": "November 16, 1999"
+  },
+  {
+    "num": 71,
+    "series": "Angel",
+    "episode": "S1E7",
+    "name": "The Bachelor Party",
+    "airDate": "November 16, 1999"
+  },
+  {
+    "num": 72,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S4E8",
+    "name": "Pangs",
+    "airDate": "November 23, 1999"
+  },
+  {
+    "num": 73,
+    "series": "Angel",
+    "episode": "S1E8",
+    "name": "I Will Remember You",
+    "airDate": "November 23, 1999"
+  },
+  {
+    "num": 74,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S4E9",
+    "name": "Something Blue",
+    "airDate": "November 30, 1999"
+  },
+  {
+    "num": 75,
+    "series": "Angel",
+    "episode": "S1E9",
+    "name": "Hero",
+    "airDate": "November 30, 1999"
+  },
+  {
+    "num": 76,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S4E10",
+    "name": "Hush",
+    "airDate": "December 14, 1999"
+  },
+  {
+    "num": 77,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S4E11",
+    "name": "Doomed",
+    "airDate": "January 18, 2000"
+  },
+  {
+    "num": 78,
+    "series": "Angel",
+    "episode": "S1E10",
+    "name": "Parting Gifts",
+    "airDate": "December 14, 1999"
+  },
+  {
+    "num": 79,
+    "series": "Angel",
+    "episode": "S1E11",
+    "name": "Somnambulist",
+    "airDate": "January 18, 2000"
+  },
+  {
+    "num": 80,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S4E12",
+    "name": "A New Man",
+    "airDate": "January 25, 2000"
+  },
+  {
+    "num": 81,
+    "series": "Angel",
+    "episode": "S1E12",
+    "name": "Expecting",
+    "airDate": "January 25, 2000"
+  },
+  {
+    "num": 82,
+    "series": "Angel",
+    "episode": "S1E13",
+    "name": "She",
+    "airDate": "February 8, 2000"
+  },
+  {
+    "num": 83,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S4E13",
+    "name": "The I in Team",
+    "airDate": "February 8, 2000"
+  },
+  {
+    "num": 84,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S4E14",
+    "name": "Goodbye Iowa",
+    "airDate": "February 15, 2000"
+  },
+  {
+    "num": 85,
+    "series": "Angel",
+    "episode": "S1E14",
+    "name": "I've Got You Under My Skin",
+    "airDate": "February 15, 2000"
+  },
+  {
+    "num": 86,
+    "series": "Angel",
+    "episode": "S1E15",
+    "name": "The Prodigal",
+    "airDate": "February 22, 2000"
+  },
+  {
+    "num": 87,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S4E15",
+    "name": "This Year's Girl",
+    "airDate": "February 22, 2000"
+  },
+  {
+    "num": 88,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S4E16",
+    "name": "Who Are You?",
+    "airDate": "February 29, 2000"
+  },
+  {
+    "num": 89,
+    "series": "Angel",
+    "episode": "S1E16",
+    "name": "The Ring",
+    "airDate": "February 29, 2000"
+  },
+  {
+    "num": 90,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S4E17",
+    "name": "Superstar",
+    "airDate": "April 4, 2000"
+  },
+  {
+    "num": 91,
+    "series": "Angel",
+    "episode": "S1E17",
+    "name": "Eternity",
+    "airDate": "April 4, 2000"
+  },
+  {
+    "num": 92,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S4E18",
+    "name": "Where the Wild Things Are",
+    "airDate": "April 25, 2000"
+  },
+  {
+    "num": 93,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S4E19",
+    "name": "New Moon Rising",
+    "airDate": "May 2, 2000"
+  },
+  {
+    "num": 94,
+    "series": "Angel",
+    "episode": "S1E18",
+    "name": "Five by Five",
+    "airDate": "April 25, 2000"
+  },
+  {
+    "num": 95,
+    "series": "Angel",
+    "episode": "S1E19",
+    "name": "Sanctuary",
+    "airDate": "May 2, 2000"
+  },
+  {
+    "num": 96,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S4E20",
+    "name": "The Yoko Factor",
+    "airDate": "May 9, 2000"
+  },
+  {
+    "num": 97,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S4E21",
+    "name": "Primeval",
+    "airDate": "May 16, 2000"
+  },
+  {
+    "num": 98,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S4E22",
+    "name": "Restless",
+    "airDate": "May 23, 2000"
+  },
+  {
+    "num": 99,
+    "series": "Angel",
+    "episode": "S1E20",
+    "name": "War Zone",
+    "airDate": "May 9, 2000"
+  },
+  {
+    "num": 100,
+    "series": "Angel",
+    "episode": "S1E21",
+    "name": "Blind Date",
+    "airDate": "May 16, 2000"
+  },
+  {
+    "num": 101,
+    "series": "Angel",
+    "episode": "S1E22",
+    "name": "To Shanshu in L.A.",
+    "airDate": "May 23, 2000"
+  },
+  {
+    "num": 102,
+    "series": "Angel",
+    "episode": "S2E1",
+    "name": "Judgment",
+    "airDate": "September 26, 2000"
+  },
+  {
+    "num": 103,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S5E1",
+    "name": "Buffy vs. Dracula",
+    "airDate": "September 26, 2000"
+  },
+  {
+    "num": 104,
+    "series": "Angel",
+    "episode": "S2E2",
+    "name": "Are You Now or Have You Ever Been?",
+    "airDate": "October 3, 2000"
+  },
+  {
+    "num": 105,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S5E2",
+    "name": "Real Me",
+    "airDate": "October 3, 2000"
+  },
+  {
+    "num": 106,
+    "series": "Angel",
+    "episode": "S2E3",
+    "name": "First Impressions",
+    "airDate": "October 10, 2000"
+  },
+  {
+    "num": 107,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S5E3",
+    "name": "The Replacement",
+    "airDate": "October 10, 2000"
+  },
+  {
+    "num": 108,
+    "series": "Angel",
+    "episode": "S2E4",
+    "name": "Untouched",
+    "airDate": "October 17, 2000"
+  },
+  {
+    "num": 109,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S5E4",
+    "name": "Out of My Mind",
+    "airDate": "October 17, 2000"
+  },
+  {
+    "num": 110,
+    "series": "Angel",
+    "episode": "S2E5",
+    "name": "Dear Boy",
+    "airDate": "October 24, 2000"
+  },
+  {
+    "num": 111,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S5E5",
+    "name": "No Place Like Home",
+    "airDate": "October 24, 2000"
+  },
+  {
+    "num": 112,
+    "series": "Angel",
+    "episode": "S2E6",
+    "name": "Guise Will Be Guise",
+    "airDate": "November 7, 2000"
+  },
+  {
+    "num": 113,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S5E6",
+    "name": "Family",
+    "airDate": "November 7, 2000"
+  },
+  {
+    "num": 114,
+    "series": "Angel",
+    "episode": "S2E7",
+    "name": "Darla",
+    "airDate": "November 14, 2000"
+  },
+  {
+    "num": 115,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S5E7",
+    "name": "Fool for Love",
+    "airDate": "November 14, 2000"
+  },
+  {
+    "num": 116,
+    "series": "Angel",
+    "episode": "S2E8",
+    "name": "The Shroud of Rahmon",
+    "airDate": "November 21, 2000"
+  },
+  {
+    "num": 117,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S5E8",
+    "name": "Shadow",
+    "airDate": "November 21, 2000"
+  },
+  {
+    "num": 118,
+    "series": "Angel",
+    "episode": "S2E9",
+    "name": "The Trial",
+    "airDate": "November 28, 2000"
+  },
+  {
+    "num": 119,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S5E9",
+    "name": "Listening to Fear",
+    "airDate": "November 28, 2000"
+  },
+  {
+    "num": 120,
+    "series": "Angel",
+    "episode": "S2E10",
+    "name": "Reunion",
+    "airDate": "December 19, 2000"
+  },
+  {
+    "num": 121,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S5E10",
+    "name": "Into the Woods",
+    "airDate": "December 19, 2000"
+  },
+  {
+    "num": 122,
+    "series": "Angel",
+    "episode": "S2E11",
+    "name": "Redefinition",
+    "airDate": "January 16, 2001"
+  },
+  {
+    "num": 123,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S5E11",
+    "name": "Triangle",
+    "airDate": "January 9, 2001"
+  },
+  {
+    "num": 124,
+    "series": "Angel",
+    "episode": "S2E12",
+    "name": "Blood Money",
+    "airDate": "January 23, 2001"
+  },
+  {
+    "num": 125,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S5E12",
+    "name": "Checkpoint",
+    "airDate": "January 23, 2001"
+  },
+  {
+    "num": 126,
+    "series": "Angel",
+    "episode": "S2E13",
+    "name": "Happy Anniversary",
+    "airDate": "February 6, 2001"
+  },
+  {
+    "num": 127,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S5E13",
+    "name": "Blood Ties",
+    "airDate": "February 6, 2001"
+  },
+  {
+    "num": 128,
+    "series": "Angel",
+    "episode": "S2E14",
+    "name": "The Thin Dead Line",
+    "airDate": "February 13, 2001"
+  },
+  {
+    "num": 129,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S5E14",
+    "name": "Crush",
+    "airDate": "February 13, 2001"
+  },
+  {
+    "num": 130,
+    "series": "Angel",
+    "episode": "S2E15",
+    "name": "Reprise",
+    "airDate": "February 20, 2001"
+  },
+  {
+    "num": 131,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S5E15",
+    "name": "I Was Made to Love You",
+    "airDate": "February 20, 2001"
+  },
+  {
+    "num": 132,
+    "series": "Angel",
+    "episode": "S2E16",
+    "name": "Epiphany",
+    "airDate": "February 27, 2001"
+  },
+  {
+    "num": 133,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S5E16",
+    "name": "The Body",
+    "airDate": "February 27, 2001"
+  },
+  {
+    "num": 134,
+    "series": "Angel",
+    "episode": "S2E17",
+    "name": "Disharmony",
+    "airDate": "April 17, 2001"
+  },
+  {
+    "num": 135,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S5E17",
+    "name": "Forever",
+    "airDate": "April 17, 2001"
+  },
+  {
+    "num": 136,
+    "series": "Angel",
+    "episode": "S2E18",
+    "name": "Dead End",
+    "airDate": "April 24, 2001"
+  },
+  {
+    "num": 137,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S5E18",
+    "name": "Intervention",
+    "airDate": "April 24, 2001"
+  },
+  {
+    "num": 138,
+    "series": "Angel",
+    "episode": "S2E19",
+    "name": "Belonging",
+    "airDate": "May 1, 2001"
+  },
+  {
+    "num": 139,
+    "series": "Angel",
+    "episode": "S2E20",
+    "name": "Over the Rainbow",
+    "airDate": "May 8, 2001"
+  },
+  {
+    "num": 140,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S5E19",
+    "name": "Tough Love",
+    "airDate": "May 1, 2001"
+  },
+  {
+    "num": 141,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S5E20",
+    "name": "Spiral",
+    "airDate": "May 8, 2001"
+  },
+  {
+    "num": 142,
+    "series": "Angel",
+    "episode": "S2E21",
+    "name": "Through the Looking Glass",
+    "airDate": "May 15, 2001"
+  },
+  {
+    "num": 143,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S5E21",
+    "name": "The Weight of the World",
+    "airDate": "May 15, 2001"
+  },
+  {
+    "num": 144,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S5E22",
+    "name": "The Gift",
+    "airDate": "May 22, 2001"
+  },
+  {
+    "num": 145,
+    "series": "Angel",
+    "episode": "S2E22",
+    "name": "There's No Place Like Plrtz Glrb",
+    "airDate": "May 22, 2001"
+  },
+  {
+    "num": 146,
+    "series": "Angel",
+    "episode": "S3E1",
+    "name": "Heartthrob",
+    "airDate": "September 24, 2001"
+  },
+  {
+    "num": 147,
+    "series": "Angel",
+    "episode": "S3E2",
+    "name": "That Vision Thing",
+    "airDate": "October 1, 2001"
+  },
+  {
+    "num": 148,
+    "series": "Angel",
+    "episode": "S3E3",
+    "name": "That Old Gang of Mine",
+    "airDate": "October 8, 2001"
+  },
+  {
+    "num": 149,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S6E1",
+    "name": "Bargaining - Part 1",
+    "airDate": "October 2, 2001"
+  },
+  {
+    "num": 150,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S6E2",
+    "name": "Bargaining - Part 2",
+    "airDate": "October 2, 2001"
+  },
+  {
+    "num": 151,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S6E3",
+    "name": "After Life",
+    "airDate": "October 9, 2001"
+  },
+  {
+    "num": 152,
+    "series": "Angel",
+    "episode": "S3E4",
+    "name": "Carpe Noctem",
+    "airDate": "October 15, 2001"
+  },
+  {
+    "num": 153,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S6E4",
+    "name": "Flooded",
+    "airDate": "October 16, 2001"
+  },
+  {
+    "num": 154,
+    "series": "Angel",
+    "episode": "S3E5",
+    "name": "Fredless",
+    "airDate": "October 22, 2001"
+  },
+  {
+    "num": 155,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S6E5",
+    "name": "Life Serial",
+    "airDate": "October 23, 2001"
+  },
+  {
+    "num": 156,
+    "series": "Angel",
+    "episode": "S3E6",
+    "name": "Billy",
+    "airDate": "October 29, 2001"
+  },
+  {
+    "num": 157,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S6E6",
+    "name": "All the Way",
+    "airDate": "October 30, 2001"
+  },
+  {
+    "num": 158,
+    "series": "Angel",
+    "episode": "S3E7",
+    "name": "Offspring",
+    "airDate": "November 5, 2001"
+  },
+  {
+    "num": 159,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S6E7",
+    "name": "Once More, with Feeling",
+    "airDate": "November 6, 2001"
+  },
+  {
+    "num": 160,
+    "series": "Angel",
+    "episode": "S3E8",
+    "name": "Quickening",
+    "airDate": "November 12, 2001"
+  },
+  {
+    "num": 161,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S6E8",
+    "name": "Tabula Rasa",
+    "airDate": "November 13, 2001"
+  },
+  {
+    "num": 162,
+    "series": "Angel",
+    "episode": "S3E9",
+    "name": "Lullaby",
+    "airDate": "November 19, 2001"
+  },
+  {
+    "num": 163,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S6E9",
+    "name": "Smashed",
+    "airDate": "November 20, 2001"
+  },
+  {
+    "num": 164,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S6E10",
+    "name": "Wrecked",
+    "airDate": "November 27, 2001"
+  },
+  {
+    "num": 165,
+    "series": "Angel",
+    "episode": "S3E10",
+    "name": "Dad",
+    "airDate": "December 10, 2001"
+  },
+  {
+    "num": 166,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S6E11",
+    "name": "Gone",
+    "airDate": "January 8, 2002"
+  },
+  {
+    "num": 167,
+    "series": "Angel",
+    "episode": "S3E11",
+    "name": "Birthday",
+    "airDate": "January 14, 2002"
+  },
+  {
+    "num": 168,
+    "series": "Angel",
+    "episode": "S3E12",
+    "name": "Provider",
+    "airDate": "January 21, 2002"
+  },
+  {
+    "num": 169,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S6E12",
+    "name": "Doublemeat Palace",
+    "airDate": "January 29, 2002"
+  },
+  {
+    "num": 170,
+    "series": "Angel",
+    "episode": "S3E13",
+    "name": "Waiting in the Wings",
+    "airDate": "February 4, 2002"
+  },
+  {
+    "num": 171,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S6E13",
+    "name": "Dead Things",
+    "airDate": "February 5, 2002"
+  },
+  {
+    "num": 172,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S6E14",
+    "name": "Older and Far Away",
+    "airDate": "February 12, 2002"
+  },
+  {
+    "num": 173,
+    "series": "Angel",
+    "episode": "S3E14",
+    "name": "Couplet",
+    "airDate": "February 18, 2002"
+  },
+  {
+    "num": 174,
+    "series": "Angel",
+    "episode": "S3E15",
+    "name": "Loyalty",
+    "airDate": "February 25, 2002"
+  },
+  {
+    "num": 175,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S6E15",
+    "name": "As You Were",
+    "airDate": "February 26, 2002"
+  },
+  {
+    "num": 176,
+    "series": "Angel",
+    "episode": "S3E16",
+    "name": "Sleep Tight",
+    "airDate": "March 4, 2002"
+  },
+  {
+    "num": 177,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S6E16",
+    "name": "Hell's Bells",
+    "airDate": "March 5, 2002"
+  },
+  {
+    "num": 178,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S6E17",
+    "name": "Normal Again",
+    "airDate": "March 12, 2002"
+  },
+  {
+    "num": 179,
+    "series": "Angel",
+    "episode": "S3E17",
+    "name": "Forgiving",
+    "airDate": "April 15, 2002"
+  },
+  {
+    "num": 180,
+    "series": "Angel",
+    "episode": "S3E18",
+    "name": "Double or Nothing",
+    "airDate": "April 22, 2002"
+  },
+  {
+    "num": 181,
+    "series": "Angel",
+    "episode": "S3E19",
+    "name": "The Price",
+    "airDate": "April 29, 2002"
+  },
+  {
+    "num": 182,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S6E18",
+    "name": "Entropy",
+    "airDate": "April 30, 2002"
+  },
+  {
+    "num": 183,
+    "series": "Angel",
+    "episode": "S3E20",
+    "name": "A New World",
+    "airDate": "May 6, 2002"
+  },
+  {
+    "num": 184,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S6E19",
+    "name": "Seeing Red",
+    "airDate": "May 7, 2002"
+  },
+  {
+    "num": 185,
+    "series": "Angel",
+    "episode": "S3E21",
+    "name": "Benediction",
+    "airDate": "May 13, 2002"
+  },
+  {
+    "num": 186,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S6E20",
+    "name": "Villains",
+    "airDate": "May 14, 2002"
+  },
+  {
+    "num": 187,
+    "series": "Angel",
+    "episode": "S3E22",
+    "name": "Tomorrow",
+    "airDate": "May 20, 2002"
+  },
+  {
+    "num": 188,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S6E21",
+    "name": "Two to Go",
+    "airDate": "May 21, 2002"
+  },
+  {
+    "num": 189,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S6E22",
+    "name": "Grave",
+    "airDate": "May 21, 2002"
+  },
+  {
+    "num": 190,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S7E1",
+    "name": "Lessons",
+    "airDate": "September 24, 2002"
+  },
+  {
+    "num": 191,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S7E2",
+    "name": "Beneath You",
+    "airDate": "October 1, 2002"
+  },
+  {
+    "num": 192,
+    "series": "Angel",
+    "episode": "S4E1",
+    "name": "Deep Down",
+    "airDate": "October 6, 2002"
+  },
+  {
+    "num": 193,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S7E3",
+    "name": "Same Time, Same Place",
+    "airDate": "October 8, 2002"
+  },
+  {
+    "num": 194,
+    "series": "Angel",
+    "episode": "S4E2",
+    "name": "Ground State",
+    "airDate": "October 13, 2002"
+  },
+  {
+    "num": 195,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S7E4",
+    "name": "Help",
+    "airDate": "October 15, 2002"
+  },
+  {
+    "num": 196,
+    "series": "Angel",
+    "episode": "S4E3",
+    "name": "The House Always Wins",
+    "airDate": "October 20, 2002"
+  },
+  {
+    "num": 197,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S7E5",
+    "name": "Selfless",
+    "airDate": "October 22, 2002"
+  },
+  {
+    "num": 198,
+    "series": "Angel",
+    "episode": "S4E4",
+    "name": "Slouching Toward Bethlehem",
+    "airDate": "October 27, 2002"
+  },
+  {
+    "num": 199,
+    "series": "Angel",
+    "episode": "S4E5",
+    "name": "Supersymmetry",
+    "airDate": "November 3, 2002"
+  },
+  {
+    "num": 200,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S7E6",
+    "name": "Him",
+    "airDate": "November 5, 2002"
+  },
+  {
+    "num": 201,
+    "series": "Angel",
+    "episode": "S4E6",
+    "name": "Spin the Bottle",
+    "airDate": "November 10, 2002"
+  },
+  {
+    "num": 202,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S7E7",
+    "name": "Conversations with Dead People",
+    "airDate": "November 12, 2002"
+  },
+  {
+    "num": 203,
+    "series": "Angel",
+    "episode": "S4E7",
+    "name": "Apocalypse, Nowish",
+    "airDate": "November 17, 2002"
+  },
+  {
+    "num": 204,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S7E8",
+    "name": "Sleeper",
+    "airDate": "November 19, 2002"
+  },
+  {
+    "num": 205,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S7E9",
+    "name": "Never Leave Me",
+    "airDate": "November 26, 2002"
+  },
+  {
+    "num": 206,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S7E10",
+    "name": "Bring on the Night",
+    "airDate": "December 17, 2002"
+  },
+  {
+    "num": 207,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S7E11",
+    "name": "Showtime",
+    "airDate": "January 7, 2003"
+  },
+  {
+    "num": 208,
+    "series": "Angel",
+    "episode": "S4E8",
+    "name": "Habeas Corpses",
+    "airDate": "January 15, 2003"
+  },
+  {
+    "num": 209,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S7E12",
+    "name": "Potential",
+    "airDate": "January 21, 2003"
+  },
+  {
+    "num": 210,
+    "series": "Angel",
+    "episode": "S4E9",
+    "name": "Long Day's Journey",
+    "airDate": "January 22, 2003"
+  },
+  {
+    "num": 211,
+    "series": "Angel",
+    "episode": "S4E10",
+    "name": "Awakening",
+    "airDate": "January 29, 2003"
+  },
+  {
+    "num": 212,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S7E13",
+    "name": "The Killer in Me",
+    "airDate": "February 4, 2003"
+  },
+  {
+    "num": 213,
+    "series": "Angel",
+    "episode": "S4E11",
+    "name": "Soulless",
+    "airDate": "February 5, 2003"
+  },
+  {
+    "num": 214,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S7E14",
+    "name": "First Date",
+    "airDate": "February 11, 2003"
+  },
+  {
+    "num": 215,
+    "series": "Angel",
+    "episode": "S4E12",
+    "name": "Calvary",
+    "airDate": "February 12, 2003"
+  },
+  {
+    "num": 216,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S7E15",
+    "name": "Get It Done",
+    "airDate": "February 18, 2003"
+  },
+  {
+    "num": 217,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S7E16",
+    "name": "Storyteller",
+    "airDate": "February 25, 2003"
+  },
+  {
+    "num": 218,
+    "series": "Angel",
+    "episode": "S4E13",
+    "name": "Salvage",
+    "airDate": "March 5, 2003"
+  },
+  {
+    "num": 219,
+    "series": "Angel",
+    "episode": "S4E14",
+    "name": "Release",
+    "airDate": "March 12, 2003"
+  },
+  {
+    "num": 220,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S7E17",
+    "name": "Lies My Parents Told Me",
+    "airDate": "March 25, 2003"
+  },
+  {
+    "num": 221,
+    "series": "Angel",
+    "episode": "S4E15",
+    "name": "Orpheus",
+    "airDate": "March 19, 2003"
+  },
+  {
+    "num": 222,
+    "series": "Angel",
+    "episode": "S4E16",
+    "name": "Players",
+    "airDate": "March 26, 2003"
+  },
+  {
+    "num": 223,
+    "series": "Angel",
+    "episode": "S4E17",
+    "name": "Inside Out",
+    "airDate": "April 2, 2003"
+  },
+  {
+    "num": 224,
+    "series": "Angel",
+    "episode": "S4E18",
+    "name": "Shiny Happy People",
+    "airDate": "April 9, 2003"
+  },
+  {
+    "num": 225,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S7E18",
+    "name": "Dirty Girls",
+    "airDate": "April 15, 2003"
+  },
+  {
+    "num": 226,
+    "series": "Angel",
+    "episode": "S4E19",
+    "name": "The Magic Bullet",
+    "airDate": "April 16, 2003"
+  },
+  {
+    "num": 227,
+    "series": "Angel",
+    "episode": "S4E20",
+    "name": "Sacrifice",
+    "airDate": "April 23, 2003"
+  },
+  {
+    "num": 228,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S7E19",
+    "name": "Empty Places",
+    "airDate": "April 29, 2003"
+  },
+  {
+    "num": 229,
+    "series": "Angel",
+    "episode": "S4E21",
+    "name": "Peace Out",
+    "airDate": "April 30, 2003"
+  },
+  {
+    "num": 230,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S7E20",
+    "name": "Touched",
+    "airDate": "May 6, 2003"
+  },
+  {
+    "num": 231,
+    "series": "Angel",
+    "episode": "S4E22",
+    "name": "Home",
+    "airDate": "May 7, 2003"
+  },
+  {
+    "num": 232,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S7E21",
+    "name": "End of Days",
+    "airDate": "May 13, 2003"
+  },
+  {
+    "num": 233,
+    "series": "Buffy the Vampire Slayer",
+    "episode": "S7E22",
+    "name": "Chosen",
+    "airDate": "May 20, 2003"
+  },
+  {
+    "num": 234,
+    "series": "Angel",
+    "episode": "S5E1",
+    "name": "Conviction",
+    "airDate": "October 1, 2003"
+  },
+  {
+    "num": 235,
+    "series": "Angel",
+    "episode": "S5E2",
+    "name": "Just Rewards",
+    "airDate": "October 8, 2003"
+  },
+  {
+    "num": 236,
+    "series": "Angel",
+    "episode": "S5E3",
+    "name": "Unleashed",
+    "airDate": "October 15, 2003"
+  },
+  {
+    "num": 237,
+    "series": "Angel",
+    "episode": "S5E4",
+    "name": "Hell Bound",
+    "airDate": "October 22, 2003"
+  },
+  {
+    "num": 238,
+    "series": "Angel",
+    "episode": "S5E5",
+    "name": "Life of the Party",
+    "airDate": "October 29, 2003"
+  },
+  {
+    "num": 239,
+    "series": "Angel",
+    "episode": "S5E6",
+    "name": "The Cautionary Tale of Numero Cinco",
+    "airDate": "November 5, 2003"
+  },
+  {
+    "num": 240,
+    "series": "Angel",
+    "episode": "S5E7",
+    "name": "Lineage",
+    "airDate": "November 12, 2003"
+  },
+  {
+    "num": 241,
+    "series": "Angel",
+    "episode": "S5E8",
+    "name": "Destiny",
+    "airDate": "November 19, 2003"
+  },
+  {
+    "num": 242,
+    "series": "Angel",
+    "episode": "S5E9",
+    "name": "Harm's Way",
+    "airDate": "January 14, 2004"
+  },
+  {
+    "num": 243,
+    "series": "Angel",
+    "episode": "S5E10",
+    "name": "Soul Purpose",
+    "airDate": "January 21, 2004"
+  },
+  {
+    "num": 244,
+    "series": "Angel",
+    "episode": "S5E11",
+    "name": "Damage",
+    "airDate": "January 28, 2004"
+  },
+  {
+    "num": 245,
+    "series": "Angel",
+    "episode": "S5E12",
+    "name": "You're Welcome",
+    "airDate": "February 4, 2004"
+  },
+  {
+    "num": 246,
+    "series": "Angel",
+    "episode": "S5E13",
+    "name": "Why We Fight",
+    "airDate": "February 11, 2004"
+  },
+  {
+    "num": 247,
+    "series": "Angel",
+    "episode": "S5E14",
+    "name": "Smile Time",
+    "airDate": "February 18, 2004"
+  },
+  {
+    "num": 248,
+    "series": "Angel",
+    "episode": "S5E15",
+    "name": "A Hole in the World",
+    "airDate": "February 25, 2004"
+  },
+  {
+    "num": 249,
+    "series": "Angel",
+    "episode": "S5E16",
+    "name": "Shells",
+    "airDate": "March 3, 2004"
+  },
+  {
+    "num": 250,
+    "series": "Angel",
+    "episode": "S5E17",
+    "name": "Underneath",
+    "airDate": "April 14, 2004"
+  },
+  {
+    "num": 251,
+    "series": "Angel",
+    "episode": "S5E18",
+    "name": "Origin",
+    "airDate": "April 21, 2004"
+  },
+  {
+    "num": 252,
+    "series": "Angel",
+    "episode": "S5E19",
+    "name": "Time Bomb",
+    "airDate": "April 28, 2004"
+  },
+  {
+    "num": 253,
+    "series": "Angel",
+    "episode": "S5E20",
+    "name": "The Girl in Question",
+    "airDate": "May 5, 2004"
+  },
+  {
+    "num": 254,
+    "series": "Angel",
+    "episode": "S5E21",
+    "name": "Power Play",
+    "airDate": "May 12, 2004"
+  },
+  {
+    "num": 255,
+    "series": "Angel",
+    "episode": "S5E22",
+    "name": "Not Fade Away",
+    "airDate": "May 19, 2004"
+  }
+]
