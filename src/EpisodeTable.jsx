@@ -6,6 +6,7 @@ export default function EpisodeTable({
   watched = new Set(),
   onToggle = () => {},
   colorEnabled = true,
+  nextNum = null,
 }) {
   const sorted = [...episodes].sort((a, b) => a.num - b.num);
   return (
@@ -28,6 +29,7 @@ export default function EpisodeTable({
             className={[
               colorEnabled ? classFor(ep.series) : "",
               watched.has(ep.num) ? "is-watched" : "",
+              ep.num === nextNum ? "is-next" : "",
             ]
               .filter(Boolean)
               .join(" ")}
