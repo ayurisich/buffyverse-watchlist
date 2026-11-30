@@ -14,3 +14,18 @@ test("returns all when nothing excluded", () => {
 test("drops excluded series and keeps order", () => {
   expect(visibleEpisodes(eps, new Set(["A"])).map((e) => e.num)).toEqual([2]);
 });
+
+test("hideWatched drops watched episodes", () => {
+  const opts = { hideWatched: true, watched: new Set([1]) };
+  expect(visibleEpisodes(eps, new Set(), opts).map((e) => e.num)).toEqual([2, 3]);
+});
+
+test("hideWatched off keeps watched episodes", () => {
+  const opts = { hideWatched: false, watched: new Set([1]) };
+  expect(visibleEpisodes(eps, new Set(), opts)).toHaveLength(3);
+});
+
+test("hideWatched combines with excluded series", () => {
+  const opts = { hideWatched: true, watched: new Set([2]) };
+  expect(visibleEpisodes(eps, new Set(["A"]), opts)).toEqual([]);
+});
