@@ -30,3 +30,6 @@ h1 {
 .ep-table tr.is-watched {
   opacity: 0.45;
 }
+
+.series-filter { display: flex; gap: 0.5rem; margin: 1rem 0; }
+.series-filter button.excluded { opacity: 0.4; text-decoration: line-through; }
