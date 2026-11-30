@@ -22,3 +22,5 @@ comment** before it merges. Rules: [docs/issue-workflow.md](docs/issue-workflow.
     BUFFY_PICKUP_DRY_RUN=1 python3 scripts/pickup/pickup.py   # see what it would claim
     scripts/pickup/install-launchd.sh --cap 1     # start autonomous pickup
     scripts/pickup/install-launchd.sh --uninstall # stop it
+
+The `PR Gate` check blocks merging until the PR links its issue and carries a fresh self-certification comment.
