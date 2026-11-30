@@ -7,7 +7,7 @@ test("each series maps to its Disney+ url", () => {
   expect(streamingFor("Buffy the Vampire Slayer (1992 film)").url).toMatch(
     /entity-d4d5d896/,
   );
-  expect(streamingFor("Angel").label).toBe("Disney+");
+  expect(streamingFor("Angel").label).toBe("Watch on Disney+");
 });
 
 test("unknown series returns null", () => {

@@ -66,9 +66,9 @@ export default function App() {
   };
 
   const onMarkAll = () =>
-    replaceWatched("Mark all episodes as watched?", allNums(episodes));
+    replaceWatched("Mark all episodes as watched? Your progress is saved in this browser.", allNums(episodes));
   const onClearAll = () =>
-    replaceWatched("Clear all watched progress?", new Set());
+    replaceWatched("Clear watched status for all episodes? This removes your saved progress from this browser and cannot be undone.", new Set());
 
   return (
     <div className="app">
@@ -108,21 +108,21 @@ export default function App() {
         />
         <div className="list-actions">
           <button type="button" onClick={() => setHideWatched(!hideWatched)}>
-            {hideWatched ? "SHOW ALL" : "HIDE WATCHED"}
+            {hideWatched ? "Show watched episodes" : "Hide watched episodes"}
           </button>
           <button type="button" onClick={() => setColorEnabled(!colorEnabled)}>
-            {colorEnabled ? "DISABLE COLOR" : "ENABLE COLOR"}
+            {colorEnabled ? "Turn off series colors" : "Turn on series colors"}
           </button>
           <button type="button" onClick={onScrollEnd}>
-            END
+            Jump to last episode
           </button>
           <details className="bulk">
             <summary>Bulk actions</summary>
             <button type="button" onClick={onMarkAll}>
-              Mark all watched
+              Mark all episodes watched
             </button>
             <button type="button" onClick={onClearAll}>
-              Clear all
+              Clear watched progress
             </button>
           </details>
         </div>

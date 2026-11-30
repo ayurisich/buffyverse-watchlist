@@ -55,7 +55,7 @@ test("Watch column links known series in a new tab, blank otherwise", () => {
     { num: 2, series: "Show A", episode: "S1E1", name: "B" },
   ];
   render(<EpisodeTable episodes={eps} />);
-  const links = screen.getAllByRole("link", { name: "Disney+" });
+  const links = screen.getAllByRole("link", { name: "Watch on Disney+" });
   expect(links.length).toBe(1);
   expect(links[0].getAttribute("href")).toMatch(/disneyplus\.com/);
   expect(links[0].getAttribute("target")).toBe("_blank");
