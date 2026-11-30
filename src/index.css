@@ -1,7 +1,28 @@
 :root {
+  color-scheme: dark light;
+  --bg: #000;
+  --fg: #fff;
+  --surface: #333;
+  --border: #666;
+  --muted: #b0b0b0;
+  --accent: #ff5555;
   --series-movie: rgba(160, 120, 40, 0.35);
   --series-buffy: rgba(150, 40, 60, 0.35);
   --series-angel: rgba(40, 80, 150, 0.35);
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #fff;
+    --fg: #111;
+    --surface: #e4e4e4;
+    --border: #767676;
+    --muted: #595959;
+    --accent: #b00020;
+    --series-movie: rgba(220, 170, 60, 0.4);
+    --series-buffy: rgba(210, 70, 100, 0.3);
+    --series-angel: rgba(70, 120, 210, 0.3);
+  }
 }
 
 .ep-table tr.movie,
@@ -22,8 +43,8 @@ body,
 #root {
   min-height: 100%;
   margin: 0;
-  background: #000;
-  color: #fff;
+  background: var(--bg);
+  color: var(--fg);
 }
 
 .navbar {
@@ -71,12 +92,13 @@ body,
 }
 
 .series-filter { display: flex; gap: 0.5rem; margin: 1rem 0; }
+.series-filter button { color: var(--fg); background: var(--surface); border: 1px solid var(--border); }
 .series-filter button.excluded { opacity: 0.4; text-decoration: line-through; }
 
 .progress { margin: 0 1rem 1rem; }
-.progress-bar { height: 0.75rem; background: #333; border-radius: 0.375rem; overflow: hidden; }
-.progress-fill { height: 100%; background: #c00; }
-.progress-text { margin: 0.5rem 0 0; }
+.progress-bar { height: 0.75rem; background: var(--surface); border: 1px solid var(--border); border-radius: 0.375rem; overflow: hidden; }
+.progress-fill { height: 100%; background: var(--accent); }
+.progress-text { margin: 0.5rem 0 0; color: var(--muted); }
 
 .app { display: flex; flex-direction: column; height: 100vh; overflow: hidden; }
 .table-wrap { flex: 1; overflow-y: auto; }
