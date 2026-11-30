@@ -22,6 +22,7 @@ export default function App() {
   const [watched, setWatched] = useState(() => loadSet(WATCHED_KEY));
   const [excluded, setExcluded] = useState(() => loadSet(EXCLUDED_KEY));
   const [hideWatched, setHideWatched] = useState(false);
+  const [colorEnabled, setColorEnabled] = useState(true);
 
   const wrapRef = useRef(null);
 
@@ -64,7 +65,11 @@ export default function App() {
   return (
     <div className="app">
       <h1>Buffyverse Watchlist</h1>
-      <SeriesFilter excluded={excluded} onToggle={onToggleSeries} />
+      <SeriesFilter
+        excluded={excluded}
+        onToggle={onToggleSeries}
+        colorEnabled={colorEnabled}
+      />
       <Progress {...progress(episodes, excluded, watched)} />
       <button type="button" onClick={() => setHideWatched(!hideWatched)}>
         {hideWatched ? "SHOW ALL" : "HIDE WATCHED"}
@@ -75,6 +80,9 @@ export default function App() {
       <button type="button" onClick={onClearAll}>
         Clear all
       </button>
+      <button type="button" onClick={() => setColorEnabled(!colorEnabled)}>
+        {colorEnabled ? "DISABLE COLOR" : "ENABLE COLOR"}
+      </button>
       <button type="button" onClick={onScrollEnd}>
         END
       </button>
@@ -83,6 +91,7 @@ export default function App() {
           episodes={visibleEpisodes(episodes, excluded, { hideWatched, watched })}
           watched={watched}
           onToggle={onToggle}
+          colorEnabled={colorEnabled}
         />
       </div>
     </div>

@@ -1,6 +1,10 @@
 import { SERIES } from "./series.js";
 
-export default function SeriesFilter({ excluded, onToggle }) {
+export default function SeriesFilter({
+  excluded,
+  onToggle,
+  colorEnabled = true,
+}) {
   return (
     <div className="series-filter">
       {SERIES.map((s) => {
@@ -9,7 +13,9 @@ export default function SeriesFilter({ excluded, onToggle }) {
           <button
             key={s.id}
             type="button"
-            className={off ? "excluded" : ""}
+            className={[colorEnabled ? s.id : "", off ? "excluded" : ""]
+              .filter(Boolean)
+              .join(" ")}
             aria-pressed={!off}
             title={`${off ? "Show" : "Hide"} ${s.label}`}
             onClick={() => onToggle(s.name)}

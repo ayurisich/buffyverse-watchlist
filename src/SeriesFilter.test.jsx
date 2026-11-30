@@ -14,7 +14,7 @@ test("click calls handler with the series name", () => {
 test("excluded state is reflected", () => {
   render(<SeriesFilter excluded={new Set(["Angel"])} onToggle={() => {}} />);
   const angel = screen.getByText("Angel");
-  expect(angel.className).toBe("excluded");
+  expect(angel.className).toBe("angel excluded");
   expect(angel.title).toBe("Show Angel");
   expect(screen.getByText("Buffy").title).toBe("Hide Buffy");
 });
