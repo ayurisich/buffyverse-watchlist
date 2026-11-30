@@ -4,7 +4,7 @@ import EpisodeTable from "./EpisodeTable.jsx";
 import Progress from "./Progress.jsx";
 import SeriesFilter from "./SeriesFilter.jsx";
 import { progress } from "./progress.js";
-import { visibleEpisodes } from "./filters.js";
+import { allNums, visibleEpisodes } from "./filters.js";
 import { loadSet, saveSet } from "./storage.js";
 
 const WATCHED_KEY = "buffyverse-watched";
@@ -34,6 +34,17 @@ export default function App() {
     saveSet(EXCLUDED_KEY, next);
   };
 
+  const replaceWatched = (message, next) => {
+    if (!window.confirm(message)) return;
+    setWatched(next);
+    saveSet(WATCHED_KEY, next);
+  };
+
+  const onMarkAll = () =>
+    replaceWatched("Mark all episodes as watched?", allNums(episodes));
+  const onClearAll = () =>
+    replaceWatched("Clear all watched progress?", new Set());
+
   return (
     <>
       <h1>Buffyverse Watchlist</h1>
@@ -41,6 +52,12 @@ export default function App() {
       <Progress {...progress(episodes, excluded, watched)} />
       <button type="button" onClick={() => setHideWatched(!hideWatched)}>
         {hideWatched ? "SHOW ALL" : "HIDE WATCHED"}
+      </button>
+      <button type="button" onClick={onMarkAll}>
+        Mark all watched
+      </button>
+      <button type="button" onClick={onClearAll}>
+        Clear all
       </button>
       <EpisodeTable
         episodes={visibleEpisodes(episodes, excluded, { hideWatched, watched })}

@@ -1,5 +1,5 @@
 import { expect, test } from "vitest";
-import { visibleEpisodes } from "./filters.js";
+import { allNums, visibleEpisodes } from "./filters.js";
 
 const eps = [
   { num: 1, series: "A" },
@@ -23,6 +23,10 @@ test("hideWatched drops watched episodes", () => {
 test("hideWatched off keeps watched episodes", () => {
   const opts = { hideWatched: false, watched: new Set([1]) };
   expect(visibleEpisodes(eps, new Set(), opts)).toHaveLength(3);
+});
+
+test("allNums returns every episode num, ignoring filters", () => {
+  expect(allNums(eps)).toEqual(new Set([1, 2, 3]));
 });
 
 test("hideWatched combines with excluded series", () => {
