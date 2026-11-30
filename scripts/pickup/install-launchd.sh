@@ -25,6 +25,7 @@ CAP=1
 [ "${1:-}" = "--cap" ] && CAP="${2:?--cap needs a number}"
 case "$CAP" in 1|2|3) ;; *) echo "cap must be 1, 2 or 3" >&2; exit 2;; esac
 
+NODE_DIR="$(ls -d "$HOME"/.nvm/versions/node/*/bin 2>/dev/null | tail -1 || true)"
 mkdir -p "$STATE" "$(dirname "$PLIST")"
 cat > "$PLIST" <<EOF
 <?xml version="1.0" encoding="UTF-8"?>
@@ -38,7 +39,7 @@ cat > "$PLIST" <<EOF
   <key>RunAtLoad</key><true/>
   <key>WorkingDirectory</key><string>$ROOT</string>
   <key>EnvironmentVariables</key><dict>
-    <key>PATH</key><string>/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:/usr/bin:/bin</string>
+    <key>PATH</key><string>/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:${NODE_DIR:+$NODE_DIR:}/usr/bin:/bin</string>
     <key>BUFFY_PICKUP_CAP</key><string>$CAP</string>
   </dict>
   <key>StandardOutPath</key><string>$STATE/pickup.log</string>
