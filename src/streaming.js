@@ -1,4 +1,4 @@
-const label = "Disney+";
+const label = "Watch on Disney+";
 
 export const STREAMING = {
   "Buffy the Vampire Slayer (1992 film)": {

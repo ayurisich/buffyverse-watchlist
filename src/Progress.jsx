@@ -11,7 +11,7 @@ export default function Progress({ watchedCount, total, pct }) {
         <div className="progress-fill" style={{ width: `${pct}%` }} />
       </div>
       <p className="progress-text">
-        {watchedCount} / {total} watched ({pct}%)
+        {watchedCount} of {total} episodes watched ({pct}%)
       </p>
     </div>
   );
