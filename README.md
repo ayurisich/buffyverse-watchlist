@@ -26,3 +26,17 @@ comment** before it merges. Rules: [docs/issue-workflow.md](docs/issue-workflow.
 The `PR Gate` check blocks merging until the PR links its issue and carries a fresh self-certification comment.
 
 Episode data: see [DATA-LICENSE.md](DATA-LICENSE.md) for sources and licensing.
+
+## Design tooling (Impeccable)
+
+[Impeccable](https://impeccable.style/) v4.12.0 (Apache-2.0) is installed for Claude Code at project level:
+skills in `.claude/skills/impeccable`, helper agents in `.claude/agents`, product context in `PRODUCT.md`.
+Hooks are off (`--no-hooks`), telemetry is off (`.impeccable/config.json`), and no browser integration
+is installed. Pickup sessions set `IMPECCABLE_NO_TELEMETRY=1`, `IMPECCABLE_NO_UPDATE_CHECK=1` and
+`DO_NOT_TRACK=1`. Run commands in Claude Code as `/impeccable <request>`, for example
+`/impeccable polish the whole watchlist page`.
+
+Reinstall exactly this setup (the engine binary lands in `~/.impeccable/bin`; remove any browser host it
+registers under `~/Library/Application Support/*/NativeMessagingHosts`):
+
+    IMPECCABLE_NO_TELEMETRY=1 IMPECCABLE_NO_UPDATE_CHECK=1 npx impeccable@4.12.0 install --providers=claude --project --no-hooks --yes

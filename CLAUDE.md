@@ -21,3 +21,10 @@ PR with `Closes #N`, and a self-certification comment.
   tests.
 - Tests must be small and fast, and simple: no heavy mocking or fixtures.
 - Why: conserve free CI minutes and Claude credits.
+
+## Design tooling (Impeccable)
+
+The `impeccable` skill is installed (`.claude/skills/impeccable`, context in `PRODUCT.md`). Use it **only**
+when the issue explicitly asks for an `/impeccable` command. Normal feature, bug and chore work must not
+invoke it or redesign anything. Hooks and telemetry stay off; do not run `/impeccable hooks on`, `live`,
+or sign in to impeccable.style.
