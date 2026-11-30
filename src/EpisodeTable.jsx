@@ -1,7 +1,10 @@
+import { classFor } from "./series.js";
+
 export default function EpisodeTable({
   episodes,
   watched = new Set(),
   onToggle = () => {},
+  colorEnabled = true,
 }) {
   const sorted = [...episodes].sort((a, b) => a.num - b.num);
   return (
@@ -20,7 +23,12 @@ export default function EpisodeTable({
           <tr
             key={ep.num}
             data-num={ep.num}
-            className={watched.has(ep.num) ? "is-watched" : undefined}
+            className={[
+              colorEnabled ? classFor(ep.series) : "",
+              watched.has(ep.num) ? "is-watched" : "",
+            ]
+              .filter(Boolean)
+              .join(" ")}
           >
             <td className="col-watch">
               <input

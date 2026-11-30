@@ -19,6 +19,20 @@ test("renders one row per episode in num order with cell text", () => {
   expect(cells).toEqual(["", "2", "Show A", "S1E1", "Second"]);
 });
 
+test("rows carry series class when colorEnabled, none when disabled", () => {
+  const real = [
+    { num: 1, series: "Buffy the Vampire Slayer", episode: "S1E1", name: "A" },
+    { num: 2, series: "Angel", episode: "S1E1", name: "B" },
+  ];
+  const { unmount } = render(<EpisodeTable episodes={real} colorEnabled />);
+  let rows = screen.getAllByRole("row").slice(1);
+  expect(rows.map((r) => r.className)).toEqual(["buffy", "angel"]);
+  unmount();
+  render(<EpisodeTable episodes={real} colorEnabled={false} />);
+  rows = screen.getAllByRole("row").slice(1);
+  expect(rows.map((r) => r.className)).toEqual(["", ""]);
+});
+
 test("checkbox calls onToggle with num; watched row has is-watched", () => {
   const calls = [];
   render(

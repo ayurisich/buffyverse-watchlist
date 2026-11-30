@@ -1,3 +1,22 @@
+:root {
+  --series-movie: rgba(160, 120, 40, 0.35);
+  --series-buffy: rgba(150, 40, 60, 0.35);
+  --series-angel: rgba(40, 80, 150, 0.35);
+}
+
+.ep-table tr.movie,
+.series-filter button.movie {
+  background: var(--series-movie);
+}
+.ep-table tr.buffy,
+.series-filter button.buffy {
+  background: var(--series-buffy);
+}
+.ep-table tr.angel,
+.series-filter button.angel {
+  background: var(--series-angel);
+}
+
 html,
 body,
 #root {
