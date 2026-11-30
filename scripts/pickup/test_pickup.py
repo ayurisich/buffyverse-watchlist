@@ -66,6 +66,11 @@ class SessionEnv(unittest.TestCase):
             del os.environ["BUFFY_TOKEN_FILE"]
             os.unlink(fh.name)
 
+    def test_impeccable_quiet(self):
+        env = pickup.session_env(self.T)
+        self.assertEqual(env["IMPECCABLE_NO_TELEMETRY"], "1")
+        self.assertEqual(env["IMPECCABLE_NO_UPDATE_CHECK"], "1")
+
     def test_no_token_file(self):
         os.environ["BUFFY_TOKEN_FILE"] = "/nonexistent/token"
         try:

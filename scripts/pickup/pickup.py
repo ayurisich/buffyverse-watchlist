@@ -262,6 +262,10 @@ def session_env(t):
     dirs = [os.path.dirname(t.gh), os.path.dirname(t.git), os.path.dirname(t.claude),
             _node_dir(), "/opt/homebrew/bin", "/usr/local/bin", env.get("PATH", "")]
     env["PATH"] = os.pathsep.join(d for d in dirs if d)
+    # Impeccable (design skill): no telemetry, no update-check calls from sessions.
+    env["IMPECCABLE_NO_TELEMETRY"] = "1"
+    env["IMPECCABLE_NO_UPDATE_CHECK"] = "1"
+    env["DO_NOT_TRACK"] = "1"
     try:
         with open(token_file()) as fh:
             token = fh.read().strip()
