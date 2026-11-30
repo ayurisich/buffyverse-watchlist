@@ -26,9 +26,29 @@ body,
   color: #fff;
 }
 
-h1 {
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.navbar h1 {
   margin: 0;
   padding: 1rem;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0 1rem;
+  list-style: none;
+}
+
+.navbar a {
+  color: inherit;
 }
 
 .ep-table {
