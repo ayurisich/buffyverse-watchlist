@@ -5,7 +5,7 @@ related material), sibling of `../arrowverse-watchlist`. The stack is decided by
 the first feature issue.
 
 All work follows the issue-driven workflow below. No change without an issue, a
-PR with `Closes #N`, and a self-certification comment.
+PR with `Closes #N`, and a self-certification PR review.
 
 @docs/issue-workflow.md
 

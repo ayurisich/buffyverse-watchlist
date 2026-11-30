@@ -19,11 +19,11 @@ the user a question; a question is a graceful block (see 8).
 5. Push the branch and open a PR with `gh pr create`; the body must contain
    `Closes #{{NUM}}`. Watch CI (`gh pr checks --watch`), fix failures, address any
    review comments until every check except `PR Gate` is green.
-6. Post the self-certification comment exactly as specified in
+6. Post the self-certification as a PR REVIEW exactly as specified in
    docs/issue-workflow.md ("## Self-certification" first line; write it to a file
-   and use `gh pr comment --body-file`). It must be posted AFTER your last push; if
+   and use `gh pr review --comment --body-file`; a plain comment does NOT count). Post it AFTER your last push; if
    you push again, re-certify. Then wait for `PR Gate` to turn green
-   (`gh pr checks --watch`; the gate re-runs automatically on the comment).
+   (`gh pr checks --watch`; the gate re-runs automatically on the review).
 7. Merge: `gh pr merge --squash --delete-branch`. Never merge a red PR, never
    bypass the gate, never push to main. Then set the issue to
    `phase:in-production` (remove `phase:development`).

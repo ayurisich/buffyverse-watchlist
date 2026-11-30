@@ -2,8 +2,8 @@ name: PR Gate
 on:
   pull_request:
     types: [opened, synchronize, reopened, edited]
-  issue_comment:
-    types: [created, edited]
+  pull_request_review:
+    types: [submitted, edited]
 permissions:
   contents: read
   pull-requests: read
@@ -12,7 +12,7 @@ permissions:
 jobs:
   gate:
     # Required status check. Needs: `Closes #N` in the PR body and a
-    # "## Self-certification" comment by the PR author newer than the last commit.
+    # "## Self-certification" PR review by the PR author newer than the last commit.
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     steps:
@@ -29,10 +29,10 @@ jobs:
             echo "::error::PR body must contain 'Closes #N' (every change needs an issue)."; exit 1
           fi
           last_commit=$(gh api "repos/$REPO/pulls/$PR/commits" --paginate --jq '.[].commit.committer.date' | sort | tail -1)
-          cert=$(gh api "repos/$REPO/issues/$PR/comments" --paginate \
-            --jq "[.[] | select(.user.login == \"$AUTHOR\" and (.body | startswith(\"## Self-certification\")))] | map(.created_at) | sort | last // empty")
+          cert=$(gh api "repos/$REPO/pulls/$PR/reviews" --paginate \
+            --jq "[.[] | select(.user.login == \"$AUTHOR\" and (.body | startswith(\"## Self-certification\")))] | map(.submitted_at) | sort | last // empty")
           if [ -z "$cert" ]; then
-            echo "::error::No '## Self-certification' comment from $AUTHOR on this PR."; exit 1
+            echo "::error::No '## Self-certification' PR review from $AUTHOR (post it with: gh pr review --comment --body-file FILE)."; exit 1
           fi
           if [[ "$cert" < "$last_commit" ]]; then
             echo "::error::Self-certification ($cert) is older than the last commit ($last_commit); re-certify."; exit 1
@@ -40,15 +40,15 @@ jobs:
           echo "OK: issue linked; certified at $cert (last commit $last_commit)"
 
   rerun:
-    # A comment does not trigger the PR event, so re-run the gate when one is posted.
-    if: github.event_name == 'issue_comment' && github.event.issue.pull_request && startsWith(github.event.comment.body, '## Self-certification')
+    # A review does not re-trigger the PR event, so re-run the gate when one is submitted.
+    if: github.event_name == 'pull_request_review' && startsWith(github.event.review.body, '## Self-certification')
     runs-on: ubuntu-latest
     steps:
       - name: Re-run the latest gate run for this PR
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
-          PR: ${{ github.event.issue.number }}
+          PR: ${{ github.event.pull_request.number }}
         run: |
           set -euo pipefail
           branch=$(gh api "repos/$REPO/pulls/$PR" --jq .head.ref)
